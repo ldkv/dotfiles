@@ -31,3 +31,7 @@ function _auto_export_centralized_venv() {
 autoload -U add-zsh-hook
 add-zsh-hook chpwd _auto_export_centralized_venv
 _auto_export_centralized_venv
+
+if [[ -n "$UV_PROJECT_ENVIRONMENT" && -f "$UV_PROJECT_ENVIRONMENT/bin/activate" ]]; then
+  venv
+fi
