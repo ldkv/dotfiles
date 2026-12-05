@@ -133,7 +133,8 @@ setopt HIST_REDUCE_BLANKS   # Remove superfluous blanks before recording entry.
 [[ ":$PATH:" == *":$HOME/.local/bin:"* ]] || export PATH="$HOME/.local/bin:$PATH"
 eval "$(uv generate-shell-completion zsh)"
 eval "$(uvx --generate-shell-completion zsh)"
-source "$HOME/.uv_wrapper.zsh"
+#source "$HOME/.uv_wrapper.zsh"
+[[ -f .venv/bin/activate ]] && source .venv/bin/activate
 
 
 ##@ Environment variables
